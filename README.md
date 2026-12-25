@@ -1,7 +1,10 @@
+Talking Tom Camp
+
 <p align="center">
   <strong>An unofficial fan project dedicated to restoring the original Talking Tom Camp game.</strong>
 </p>
 
+⸻
 
 About the Project
 
@@ -38,6 +41,14 @@ Only one file is required to run the game — the APK.
 
 No additional server setup is required.
 
+Known Issues
+
+Since this is a restoration project, some bugs, glitches, or unexpected behavior may still occur.
+
+The game is continuously being tested and improved. Known issues will be fixed in future updates whenever possible.
+
+If you encounter a bug, consider reporting it so it can be investigated and addressed.
+
 Updates
 
 Future versions may include additional building presets, bug fixes, stability improvements, and other enhancements.
@@ -53,12 +64,3 @@ This project is not affiliated with, endorsed by, or sponsored by Outfit7 Limite
 All original characters, trademarks, artwork, audio, and other intellectual property belong to their respective owners.
 
 The purpose of this project is to preserve and restore the original gameplay experience.
-
-
-Project Repository
-
-GitHub Repository: talking-tom-camp
-
-This repository is the primary source of information about the project, releases, and updates.
-
-Always verify the authenticity of releases and download APK files only from this repository.
