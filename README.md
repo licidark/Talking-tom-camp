@@ -2,7 +2,6 @@
   <strong>An unofficial fan project dedicated to restoring the original Talking Tom Camp game.</strong>
 </p>
 
-⸻
 
 About the Project
 
@@ -55,7 +54,6 @@ All original characters, trademarks, artwork, audio, and other intellectual prop
 
 The purpose of this project is to preserve and restore the original gameplay experience.
 
-⸻
 
 Project Repository
 
