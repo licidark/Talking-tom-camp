@@ -4,7 +4,6 @@ Talking Tom Camp
   <strong>An unofficial fan project dedicated to restoring the original Talking Tom Camp game.</strong>
 </p>
 
-⸻
 
 About the Project
 
